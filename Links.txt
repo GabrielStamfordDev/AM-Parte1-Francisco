@@ -1,0 +1,67 @@
+Different Types of Learning: https://www.youtube.com/watch?v=EWmCkVfPnJ8
+Linear Regression and Gradient Descent: https://www.youtube.com/watch?v=4b4MUYve_U8&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=3&t=117s
+Lecture 3 - Locally Weighted & Logistic Regression | Stanford CS229: Machine Learning (Autumn 2018):
+
+https://www.youtube.com/watch?v=het9HFqo1TQ&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=3&t=2651s
+
+Logistic Regression: https://www.youtube.com/watch?v=CE03E80wbRE
+
+Perceptron: https://www.youtube.com/watch?v=1Q0FYfUlGuY
+
+
+Adaline: https://www.youtube.com/watch?v=9YsapKpNAWA
+
+Data Mining with Weka (3.4: Decision trees): https://www.youtube.com/watch?v=l7R9NHqvI0Y
+
+Data Mining with Weka (3.5: Pruning decision trees): https://www.youtube.com/watch?v=ncR_6UsuggY
+
+Introduction to decision trees: https://www.youtube.com/watch?v=FuJVLsZYkuE
+
+learning decision trees: https://www.youtube.com/watch?v=7SSAA1CE8Ng
+
+
+Bayesian Learning: https://www.youtube.com/watch?v=E3l26bTdtxI
+
+Bayes Decision Theory 1: https://www.youtube.com/watch?v=Lveq5dIaiXY&t=2068s
+
+Bayes Decision Theory 2: https://www.youtube.com/watch?v=nk38fmhEgt4
+
+Normal Density and Discriminant Function: https://www.youtube.com/watch?v=t-FIo6pOurg
+
+Normal Density and Discriminant Function (Contd.): https://www.youtube.com/watch?v=odGRRucv_ww
+
+Bayes Decision Theory - Binary Features: https://www.youtube.com/watch?v=n8QgOaFBR7E
+
+Maximum Likelihood Estimation: https://www.youtube.com/watch?v=pvvoK4rlzqQ
+
+Introduction to Clustering: https://www.youtube.com/watch?v=CwjLMV52tzI
+
+Kmeans Clustering: https://www.youtube.com/watch?v=qg_M37WGKG8
+
+
+Data Splits, Models & Cross-Validation: https://www.youtube.com/watch?v=rjbkWSTjHzM&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&index=8
+
+Mod-02 Lec-23 Gaussian Mixture Model (GMM): https://www.youtube.com/watch?v=ZBLyXgjBx3Q
+
+EM.1: Introduction to mixture models: https://www.youtube.com/watch?v=3JYcCbO5s6M
+
+EM.2: Expectation-maximization algorithm: https://www.youtube.com/watch?v=-mYQ-nbykCo
+
+EM.3: Visualizing the EM algorithm: https://www.youtube.com/watch?v=XLKoTqGao7U
+
+EM.4: Gaussian mixture model (GMM): https://www.youtube.com/watch?v=9YA2t78Ha68
+
+EM.5: How many Gaussians in the GMM?: https://www.youtube.com/watch?v=DAF2upJNsec
+
+EM.6: Summary: https://www.youtube.com/watch?v=ahdC21PSijU&t=3s
+
+Cluster Analysis and Cluster Validity: https://www.youtube.com/watch?v=O7EzPyET4IY&t=346s
+
+SOM: https://www.youtube.com/watch?v=_Q-aV4BgO00
+
+Kernel k-means: https://www.youtube.com/watch?v=JR2OCj2uYWo&t=1s
+
+
+
+
+
