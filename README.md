@@ -40,7 +40,9 @@ Repositório com os materiais, atividades e projeto referentes à **primeira par
 7. **Regras de Associação** (`07_Regras_Associacao`)
 
 ### Projeto Prático (`Projeto/`)
-Experimentos de aprendizagem não supervisionada e supervisionada utilizando o dataset **Spambase** (UCI):
+Projeto de Aprendizado de Máquina com o Spambase do UCI Machine Learning Repository
+Link Dataset: https://archive.ics.uci.edu/dataset/94/spambase
+Experimentos de aprendizagem não supervisionada e supervisionada:
 - **Pré-processamento e Normalização:** comparação entre `StandardScaler`, `MinMaxScaler`, `RobustScaler` e dados sem normalização, além de análise com **PCA**.
 - **Agrupamento:** aplicação do algoritmo **K-means** com seleção de $k$ baseada no **Coeficiente de Silhueta**.
 - **Classificação e Curvas de Aprendizagem:** avaliação de modelos com **KNN**, **Regressão Logística**, **Naive Bayes**, **Árvore de Decisão** e **Random Forest**.
